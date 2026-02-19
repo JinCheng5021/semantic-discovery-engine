@@ -1,0 +1,15 @@
+categories/
+*.txt
+*.npy
+*.npz
+*.pkl
+
+__pycache__/
+.idea/
+.vscode/
+.DS_Store
+*.pyc
+
+venv/
+.venv/
+env/
