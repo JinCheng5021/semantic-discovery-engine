@@ -1,5 +1,6 @@
 categories/
 *.txt
+!requirements.txt
 *.npy
 *.npz
 *.pkl
